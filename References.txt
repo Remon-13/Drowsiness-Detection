@@ -1,0 +1,29 @@
+Primary Material:
+https://www.sciencedirect.com/science/article/pii/S1877050924030898
+
+Install PyTorch:
+https://pytorch.org/get-started/locally/
+
+Train Custom ML Model:
+https://docs.ultralytics.com/yolov5/tutorials/train_custom_data/#4-visualize
+
+Run the Custom Model:
+https://docs.ultralytics.com/yolov5/tutorials/pytorch_hub_model_loading/#force-reload
+
+YOLOv5:
+https://pytorch.org/hub/ultralytics_yolov5/
+
+Install YOLOv5:
+https://github.com/ultralytics/yolov5
+
+Data Labeling:
+https://github.com/HumanSignal/labelImg
+
+Data Augmentation:
+https://albumentations.ai/docs/3-basic-usage/bounding-boxes-augmentations/
+
+Creating Custom Dataset:
+https://docs.ultralytics.com/yolov5/tutorials/train_custom_data/#1-create-a-dataset
+
+Setting Workers
+https://colab.research.google.com/github/ultralytics/yolov5/blob/master/tutorial.ipynb#scrollTo=X58w8JLpMnjH
